@@ -1,4 +1,4 @@
-# type-com
+# Savvy Learn, Inc.
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -65,4 +65,127 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 type-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://type.com/
+
+**Areas:** Company
+
+## Savvy Learn, Inc. on APIs.io
+
+Everything profiled for Savvy Learn, Inc. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/type-com/](https://apis.io/providers/type-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Type MCP](https://apis.io/apis/type-com/type-mcp/) — Type.com MCP (Machine Control Protocol) API referenced in documentation.
+- [Savvy Learn, Inc. API](https://apis.io/apis/type-com/type-com-api/) — Savvy Learn, Inc. API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Type Com Webhooks](https://apis.io/asyncapis/type-com/type-com-webhooks/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [GetApiAgentsAgentidTasksTaskidResponse](https://apis.io/schemas/type-com/type-com-get-api-agents-agentid-tasks-taskid-response/)
+- [GetV1IncidentsResponse](https://apis.io/schemas/type-com/type-com-get-v1-incidents-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Type Com Context](https://apis.io/jsonld/type-com/type-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Savvy Learn, Inc. API Rules](https://apis.io/rules/type-com/type-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Savvy Learn, Inc. Domain Security](https://apis.io/security/type-com/type-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Savvy Learn, Inc. Plans Pricing](https://apis.io/plans/type-com/type-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://type.com/)
+- [Documentation](https://docs.type.com)
+- [Getting started](https://docs.type.com/getting-started/create-space/index)
+- [API reference](https://docs.type.com/reference/type-cli/index.md)
+- [Pricing](https://type.com/pricing)
+- [Support](https://type.com/support)
+- [Changelog](https://type.com/changelog)
+- [Blog](https://type.com/blog)
+- [Terms of service](https://type.com/terms)
+- [Privacy policy](https://type.com/privacy)
+- [Status](https://status.type.com)
+
+## API Evangelist rating
+
+**Kin Score 55.1** — strong · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 41.1 |
+| Contract quality | 52.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 39.5 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 60.0 |
+
+**Agent readiness 45.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/type-com/](https://apis.io/providers/type-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Savvy Learn, Inc.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/type-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
